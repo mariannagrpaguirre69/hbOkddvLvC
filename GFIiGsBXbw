@@ -1,0 +1,12 @@
+import random
+
+players = ["Alice", "Bob", "Charlie", "David", "Eve"]
+scores = {}
+
+for player in players:
+    scores[player] = random.randint(0, 100)
+
+winner = max(scores, key=scores.get)
+
+print("Winner: ", winner)
+print("Scores: ", scores)
